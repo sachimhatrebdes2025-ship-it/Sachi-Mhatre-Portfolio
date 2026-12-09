@@ -1,0 +1,1386 @@
+/* ===GOOGLE FONTS==== */
+@import url('https://fonts.googleapis.com/css2?family=Gentium+Book+Plus&family=Gentium+Plus&family=Droid+Serif&family=Meow+Script&family=MedievalSharp&family=Boogaloo&family=Crafty+Girls&family=Life+Savers&family=Climate+Crisis&display=swap');
+
+
+/* ===GENERAL=== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html {
+    scroll-behavior: smooth;
+}
+body {
+    background: white;
+    color: #474747;
+    font-family: "Droid Serif", serif;
+    font-size: 18px;
+}
+section {
+    scroll-margin-top: 100px;
+}
+img {
+    max-width: 100%;
+}
+
+/* ===NAVBAR=== */
+
+/* NAVIGATION BAR */
+.navbar {
+  width: 94%;
+  min-height: 100px;
+  margin: 18px auto;
+  padding: 12px 38px;
+  background: #adabab;
+  border-radius: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: sticky;
+  top: 12px;
+  z-index: 20;
+}
+
+/* Circular logo container */
+.logo-link {
+  width: 70px;
+  height: 70px;
+  min-width: 70px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+
+/* Logo image */
+.logo {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+  display: block;
+}
+
+/* Navigation links */
+.nav-links {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  margin-left: 70px;
+  gap: 38px;
+}
+.nav-links a {
+  color: #474747;
+  text-decoration: none;
+  font-size: 20px;
+  white-space: nowrap;
+}
+.nav-links a:hover,
+.back-link:hover,
+.back-top:hover {
+  opacity: .65;
+}
+
+/* HOME SECTION */
+.hero {
+  min-height: 650px;
+  padding: 70px 10% 35px;
+}
+.portfolio-title {
+  font-family: "Gentium Book Plus", serif;
+  font-size: clamp(100px, 15vw, 210px);
+  line-height: .78;
+  color: #474747;
+}
+.portfolio-title h1 {
+  font-size: 1em;
+  font-weight: 700;
+}
+.portfolio-title h1:first-child {
+  margin-left: 24%;
+}
+.portfolio-title h1:last-child {
+  margin-left: 42%;
+}
+.hero h2 {
+  text-align: right;
+  font: 30px "Gentium Book Plus", serif;
+  margin: 55px 1% 0 0;
+}
+
+/* ===SECTION HEADINGS=== */
+.section-heading,
+.projects > h1,
+.about-text h1 {
+    width: 90%;
+    margin: 40px auto;
+    padding: 20px;
+    background: #adabab;
+    border-radius: 30px;
+    text-align: center;
+    font-family: "Gentium Book Plus", serif;
+    font-size: 44px;
+}
+
+/* ===ABOUT SECTION=== */
+
+.about-section {
+    padding: 50px 5%;
+}
+.about {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10%;
+    width: 100%;
+    padding: 30px 5%;
+}
+.about-text {
+    width: 50%;
+    background: #d7d7d7;
+    border-radius: 20px;
+    padding: 35px;
+}
+.about-text h1 {
+    display: none;
+}
+.about-text p {
+    font-family: "Gentium Plus", serif;
+    font-size: 19px;
+    line-height: 1.5;
+}
+.about-image {
+    width: 30%;
+    border-radius: 30px;
+    object-fit: cover;
+}
+
+/* ===PROJECTS SECTION=== */
+.projects {
+    padding: 50px 5%;
+}
+.project-intro {
+    text-align: center;
+    font-family: "Gentium Plus", serif;
+    font-style: italic;
+    font-size: 25px;
+    margin: 40px 0;
+}
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+
+    width: 100%;
+    align-items: start;
+}
+.project-card {
+    display: block;
+    width: 100%;
+    min-width: 0;
+    padding: 20px;
+    color: #474747;
+    text-decoration: none;
+}
+.project-card img {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    height: auto;
+    object-fit: cover;
+    display: block;
+}
+.project-card h2 {
+    text-align: center;
+    margin-top: 15px;
+    font-size: 22px;
+}
+.project-card:hover img {
+    opacity: 0.8;
+}
+
+/* ===GENERAL PROJECT DETAIL SETTINGS=== */
+.project-detail {
+    padding: 60px 5%;
+    margin-top: 100px;
+}
+.project-detail > h1 {
+    width: 90%;
+    margin: 0 auto 50px;
+    padding: 20px;
+    border-radius: 30px;
+    text-align: center;
+    font-size: 42px;
+    font-family: "Gentium Book Plus", serif;
+}
+.detail-content {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    padding: 20px 40px;
+}
+.detail-content img {
+    width: 50%;
+    max-height: 550px;
+    object-fit: contain;
+}
+.detail-content > div {
+    width: 50%;
+}
+.detail-content h2 {
+    font-size: 35px;
+    margin-bottom: 25px;
+}
+.detail-content p {
+    font-size: 17px;
+    line-height: 1.7;
+}
+.project-description {
+    width: 100%;
+}
+.detail-main-image {
+    display: block;
+    max-width: 100%;
+    object-fit: contain;
+}
+.back-link {
+    display: inline-block;
+    margin: 40px;
+
+    color: #474747;
+    text-decoration: none;
+}
+.back-link:hover {
+    text-decoration: underline;
+}
+
+/* ===PROJECT TITLE COLOURS AND FONTS=== */
+
+#barbie > h1 {
+    background: #f6b4e0;
+    font-family: "Meow Script", cursive;
+    color: #ff0b99;
+}
+#black-heart > h1 {
+    background: #313030;
+    color: #c3c1c1;
+    font-family: "MedievalSharp", cursive;
+}
+#lays > h1 {
+    background: #f2d657;
+    font-family: "Boogaloo", sans-serif;
+}
+
+#hologram > h1 {
+    background: #c4e2f1;
+    color: #08419e;
+    font-family: "Crafty Girls", cursive;
+}
+#koi > h1 {
+    background: #f94c4c;
+    color: #ffd3d3;
+    font-family: "Life Savers", serif;
+}
+#map > h1 {
+    background: #08d037;
+    color: white;
+    font-family: "Climate Crisis", sans-serif;
+}
+
+/* ===BARBIE PROJECT=== */
+/* BARBIE PROJECT PAGE */
+
+.barbie-title {
+  width: 92%;
+  margin: 20px auto 36px;
+  padding: 8px 15px;
+  background-color: #f0b2dc;
+  border-radius: 18px;
+  text-align: center;
+  font-family: "Meow Script", cursive;
+  font-size: 40px;
+  color: #393039;
+}
+
+/* Main two-column layout */
+.barbie-layout {
+  width: 92%;
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 26px;
+  align-items: start;
+}
+
+/* Left poster */
+.barbie-poster {
+  width: 100%;
+  display: block;
+  height: auto;
+  object-fit: contain;
+}
+
+/* Right column */
+.barbie-right {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+}
+
+/* Project heading */
+.barbie-right h2 {
+  margin: 18px 0 12px;
+  color: #e52b91;
+  font-family: "Meow Script", cursive;
+  font-size: 38px;
+  font-weight: normal;
+  line-height: 1.2;
+}
+
+/* Description */
+.barbie-right p {
+  margin: 0 0 12px;
+  color: #d93691;
+  font-family: "Gentium Book Plus", serif;
+  font-size: 23px;
+  line-height: 1.05;
+}
+
+/* Process screenshot */
+.barbie-process {
+  width: 100%;
+  height: auto;
+  display: block;
+  margin-top: 60px;
+  object-fit: contain;
+}
+
+/* Back link */
+.barbie-back {
+  display: block;
+  width: fit-content;
+  margin: 16px auto 8px;
+  color: #e52b91;
+  text-decoration: none;
+  font-family: "Meow Script", cursive;
+  font-size: 30px;
+}
+
+.barbie-back:hover {
+  opacity: 0.7;
+}
+
+
+
+/* ===BLACK HEART PROJECT=== */
+/* BLACK HEART PROJECT */
+
+.black-heart-section {
+  width: 100%;
+  align-items: center;
+  padding: 16px 0 10px;
+}
+
+/* TITLE BAR */
+.black-heart-title {
+  width: 92%;
+  margin: 20px auto 36px;
+  padding: 8px 15px;
+  background-color: #303030;
+  color: #d6c9d0;
+  border-radius: 24px;
+  text-align: center;
+  font-family: "MedievalSharp", cursive;
+  font-size: 40px;
+  font-weight: normal;
+}
+
+/* THREE-COLUMN LAYOUT */
+.black-heart-layout {
+  width: 84%;
+  max-width: 1500px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 30px;
+  align-items: start;
+}
+
+/* IMPORTANT: KEEP ALL IMAGES UNCROPPED */
+.black-heart-layout img {
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: contain;
+}
+
+/* LEFT COLUMN */
+.black-heart-left {
+  display: flex;
+  flex-direction: column;
+}
+
+.heart-main-print {
+  width: 100%;
+  height: auto;
+}
+
+.black-heart-left h2 {
+  margin: 42px 0 0;
+  font-family: "MedievalSharp", cursive;
+  font-size: 30px;
+  font-weight: normal;
+  color: #252525;
+}
+
+/* MIDDLE COLUMN */
+.black-heart-middle {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.black-heart-middle img {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+/* RIGHT COLUMN */
+.black-heart-right {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.black-heart-description h2 {
+  margin: 0 0 2px;
+  font-family: "MedievalSharp", cursive;
+  font-size: 35px;
+  font-weight: bold;
+  color: #252525;
+}
+
+.black-heart-description p {
+  margin: 0;
+  font-family: "Gentium Book Plus", serif;
+  font-size: 20px;
+  line-height: 1.1;
+  color: #333333;
+}
+
+/* FINAL PRINT */
+.heart-final-print {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+/* BACK LINK */
+.black-heart-back {
+  display: block;
+  width: fit-content;
+  margin: 14px auto 0;
+  color: #292929;
+  text-decoration: none;
+  font-family: "MedievalSharp", cursive;
+  font-size: 22px;
+}
+
+/* ===LAYS PROJECT=== */
+/* LAYS PROJECT PAGE */
+
+.lays-section {
+  width: 100%;
+  padding: 30px 0 10px;
+}
+
+/* LAYS TITLE BAR */
+.lays-title {
+  width: 92%;
+  margin: 0 auto 35px;
+  padding: 5px 15px;
+  background-color: #f2d957;
+  color: #292929;
+  border-radius: 18px;
+  text-align: center;
+  font-family: "Boogaloo", cursive;
+  font-size: 40px;
+  font-weight: normal;
+}
+
+/* LAYS TWO-COLUMN LAYOUT */
+.lays-layout {
+  width: 92%;
+  max-width: 1250px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 18px;
+  align-items: start;
+}
+
+/* LAYS LEFT COLUMN */
+.lays-left {
+  min-width: 0;
+}
+
+/* TWO IDEATION IMAGES */
+.lays-sketches {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+  align-items: start;
+}
+
+.lays-sketches img {
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: contain;
+  object-position: top center;
+}
+
+/* LAYS PROJECT HEADING */
+.lays-left h2 {
+  margin: 26px 0 12px;
+  color: #e9ce4e;
+  font-family: "Boogaloo", cursive;
+  font-size: 38px;
+  font-weight: normal;
+  line-height: 1.1;
+}
+
+/* LAYS DESCRIPTION */
+.lays-left p {
+  margin: 0;
+  color: #dfc64d;
+  font-family: "Gentium Book Plus", serif;
+  font-size: 26px;
+  line-height: 1.05;
+}
+
+/* LAYS RIGHT COLUMN */
+.lays-right {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+/* TOP IMAGE ROW */
+.lays-top-images {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+  align-items: start;
+}
+
+/* PACKET DESIGNS AND MOCKUP */
+.lays-top-images img {
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: contain;
+  object-position: center;
+}
+
+/* FINAL PACKAGING GRID */
+.lays-final-grid {
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: contain;
+  object-position: top center;
+}
+
+/* LAYS BACK LINK */
+.lays-back {
+  display: block;
+  width: fit-content;
+  margin: 20px auto 8px;
+  color: #e5c94b;
+  text-decoration: none;
+  font-family: "Boogaloo", cursive;
+  font-size: 29px;
+}
+
+.lays-back:hover {
+  opacity: 0.65;
+}
+
+/* ===HOLOGRAM PROJECT=== */
+
+.dream-section {
+  width: 100%;
+  padding: 15px 0 20px;
+}
+
+/* TITLE BAR */
+.dream-title {
+  width: 92%;
+  margin: 0 auto 35px;
+  padding: 5px 15px;
+  background-color: #c4e3ef;
+  color: #164c91;
+  border-radius: 20px;
+  text-align: center;
+  font-family: "Crafty Girls", cursive;
+  font-size: 40px;
+  font-weight: normal;
+}
+
+/* MAIN TWO-COLUMN LAYOUT */
+.dream-layout {
+  width: 94%;
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 0.6fr 1fr;
+  gap: 18px;
+  align-items: start;
+}
+
+/* LEFT COLUMN */
+.dream-left {
+  min-width: 0;
+}
+
+/* LARGE LEFT ARTWORK */
+.dream-main-art {
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: contain;
+}
+
+/* LEFT HEADING */
+.dream-left h2 {
+  margin: 15px 0 15px;
+  color: #164c91;
+  font-family: "Crafty Girls", cursive;
+  font-size: 35px;
+  font-weight: normal;
+  line-height: 1.1;
+}
+
+/* LEFT DESCRIPTION */
+.dream-left p {
+  margin: 0;
+  color: #244d80;
+  font-family: "Gentium Book Plus", serif;
+  font-size: 22px;
+  line-height: 1.05;
+}
+
+/* RIGHT COLUMN */
+.dream-right {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+/* TOP TWO IMAGES */
+.dream-top-images {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+  align-items: start;
+}
+
+/* TOP IMAGE SIZING */
+.dream-top-images img {
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: contain;
+}
+
+/* LARGE BOTTOM IMAGE */
+.dream-final-art {
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: contain;
+}
+
+/* BACK LINK */
+.dream-back {
+  display: block;
+  width: fit-content;
+  margin: 15px auto 8px;
+  color: #164c91;
+  text-decoration: none;
+  font-family: "Crafty Girls", cursive;
+  font-size: 27px;
+}
+
+.dream-back:hover {
+  opacity: 0.65;
+}
+
+
+/* ===KOI PROJECT=== */
+
+.koi-section {
+  width: 100%;
+  padding: 15px 0 15px;
+}
+
+/* TITLE BAR */
+.koi-title {
+  width: 92%;
+  margin: 0 auto 35px;
+  padding: 5px 15px;
+  background-color: #f64c50;
+  color: #f8e5d5;
+  border-radius: 18px;
+  text-align: center;
+  font-family: "Life Savers", serif;
+  font-size: 40px;
+  font-weight: normal;
+  line-height: 1.3;
+}
+
+/* MAIN LAYOUT */
+.koi-layout {
+  width: 94%;
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1.06fr 1.8fr;
+  gap: 18px;
+  align-items: start;
+}
+
+/* LEFT COLUMN */
+.koi-left {
+  min-width: 0;
+}
+
+/* LEFT TOP IMAGE */
+.koi-left-image {
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: contain;
+}
+
+/* LEFT HEADING */
+.koi-left h2 {
+  margin: 20px 0 10px;
+  color: #e9575a;
+  font-family: "Life Savers", serif;
+  font-size: 30px;
+  font-weight: normal;
+  line-height: 1.05;
+}
+
+/* DESCRIPTION */
+.koi-left p {
+  margin: 0;
+  color: #d85b5d;
+  font-family: "Gentium Book Plus", serif;
+  font-size: 20px;
+  line-height: 1.05;
+}
+
+/* RIGHT COLUMN */
+.koi-right {
+  min-width: 0;
+  display: grid;
+  grid-template-columns: 0.75fr 1fr;
+  grid-template-rows: auto auto;
+  gap: 17px;
+  align-items: stretch;
+}
+
+/* MIDDLE COLUMN - TWO IMAGES */
+.koi-process-images {
+  grid-column: 1;
+  grid-row: 1 / 3;
+  min-width: 0;
+  display: grid;
+  grid-template-rows: 1fr 1fr;
+  gap: 17px;
+}
+
+/* MIDDLE IMAGES */
+.koi-process-images img {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  display: block;
+  object-fit: cover;
+}
+
+/* RIGHT FINAL T-SHIRT IMAGE */
+.koi-final-image {
+  grid-column: 2;
+  grid-row: 1 / 3;
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  object-position: center;
+}
+
+/* BACK LINK */
+.koi-back {
+  display: block;
+  width: fit-content;
+  margin: 15px auto 8px;
+  color: #e9575a;
+  text-decoration: none;
+  font-family: "Life Savers", serif;
+  font-size: 28px;
+}
+
+.koi-back:hover {
+  opacity: 0.65;
+}
+
+/* ===MUMBAI MOSAIC PROJECT=== */
+
+.mosaic-section {
+  width: 100%;
+  padding: 15px 0 15px;
+}
+
+/* TITLE BAR */
+.mosaic-title {
+  width: 92%;
+  margin: 0 auto 35px;
+  padding: 5px 15px;
+  background-color: #00c83e;
+  color: #ffffff;
+  border-radius: 18px;
+  text-align: center;
+  font-family: "Climate Crisis", sans-serif;
+  font-size: 40px;
+  font-weight: normal;
+  line-height: 1.3;
+}
+
+/* MAIN LAYOUT */
+.mosaic-layout {
+  width: 94%;
+  max-width: 1200px;
+  margin: 0 auto;
+
+  display: grid;
+  grid-template-columns: 0.73fr 1fr;
+  gap: 13px;
+
+  align-items: start;
+}
+
+/* LEFT COLUMN */
+.mosaic-left {
+  min-width: 0;
+}
+.mosaic-main-image {
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: contain;
+}
+
+/* RIGHT COLUMN */
+.mosaic-right {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* TOP TWO IMAGES */
+.mosaic-top-images {
+  width: 100%;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 13px;
+  align-items: stretch;
+}
+
+/* TOP IMAGE SIZING */
+.mosaic-top-images img {
+  width: 100%;
+  aspect-ratio: 0.84;
+  display: block;
+  object-fit: cover;
+  object-position: center;
+}
+
+/* PROJECT DESCRIPTION */
+.mosaic-description {
+  width: 100%;
+  text-align: center;
+}
+
+/* DESCRIPTION HEADING */
+.mosaic-description h2 {
+  margin: 0 0 8px;
+  color: #00c83e;
+  font-family: "Climate Crisis", sans-serif;
+  font-size: 30px;
+  font-weight: normal;
+  line-height: 1.05;
+}
+
+/* DESCRIPTION TEXT */
+.mosaic-description p {
+  margin: 0;
+  color: #159b43;
+  font-family: "Gentium Book Plus", serif;
+  font-size: 23px;
+  line-height: 1.05;
+  text-align: center;
+}
+
+/* BACK LINK */
+.mosaic-back {
+  display: block;
+  width: fit-content;
+  margin: 15px auto 8px;
+  color: #00c83e;
+  text-decoration: none;
+  font-family: "Climate Crisis", sans-serif;
+  font-size: 29px;
+}
+.mosaic-back:hover {
+  opacity: 0.65;
+}
+
+/* ===GENERAL PROJECT IMAGE GALLERIES=== */
+
+.project-gallery {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    margin: 40px 0;
+    align-items: center;
+}
+.project-gallery img {
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: contain;
+}
+.project-gallery .wide-image {
+    grid-column: span 2;
+}
+.project-gallery .small-image {
+    width: 80%;
+    margin: auto;
+}
+
+/* ===FOOTER=== */
+.contact {
+    width: 90%;
+    margin: 150px auto 40px;
+    padding: 50px;
+    background: #adabab;
+    border-radius: 30px;
+    text-align: center;
+}
+.contact h1 {
+    font-family: "Gentium Book Plus", serif;
+    font-size: 45px;
+    margin-bottom: 20px;
+}
+.contact p {
+    margin-bottom: 10px;
+}
+.contact a {
+    color: #474747;
+}
+.footer-image {
+    margin: 40px auto;
+    width: 80%;
+}
+.footer-image img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+.back-top {
+    display: block;
+    text-decoration: none;
+    color: #474747;
+    margin-top: 30px;
+}
+
+
+/* TABLET */
+@media (max-width: 1024px) {
+    .navbar {
+        width: 94%;
+        padding: 12px 25px;
+    }
+    .nav-links {
+        margin-left: 20px;
+        gap: 20px;
+    }
+    .nav-links a {
+        font-size: 17px;
+    }
+    .hero {
+        min-height: 550px;
+    }
+    .project-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+    }
+    .about {
+        gap: 5%;
+    }
+    .about-text {
+        width: 60%;
+    }
+    .about-image {
+        width: 35%;
+    }
+    .black-heart-layout {
+        width: 92%;
+        gap: 18px;
+    }
+    .detail-content {
+        padding: 20px;
+    }
+}
+/* ===TABLET - PROJECT DESCRIPTION FIX=== */
+@media (min-width: 481px) and (max-width: 1024px) {
+
+  /* PREVENT TEXT FROM OVERFLOWING COLUMNS */
+  .barbie-layout,
+  .black-heart-layout,
+  .lays-layout,
+  .dream-layout,
+  .koi-layout,
+  .mosaic-layout {
+    min-width: 0;
+  }
+  .barbie-layout > *,
+  .black-heart-layout > *,
+  .lays-layout > *,
+  .dream-layout > *,
+  .koi-layout > *,
+  .mosaic-layout > * {
+    min-width: 0;
+  }
+
+  /* BARBIE */
+  .barbie-right p {
+    font-size: 17px;
+    line-height: 1.2;
+    overflow-wrap: break-word;
+  }
+
+  /* BLACK HEART */
+  .black-heart-description p {
+    font-size: 16px;
+    line-height: 1.3;
+    overflow-wrap: break-word;
+  }
+
+  /* LAY'S */
+  .lays-left p {
+    font-size: 18px;
+    line-height: 1.2;
+    overflow-wrap: break-word;
+  }
+
+  /* HOLOGRAM */
+  .dream-left p {
+    font-size: 17px;
+    line-height: 1.25;
+    overflow-wrap: break-word;
+  }
+
+  /* KOI */
+  .koi-left p {
+    font-size: 17px;
+    line-height: 1.25;
+    overflow-wrap: break-word;
+  }
+
+  /* MUMBAI MOSAIC */
+  .mosaic-description p {
+    font-size: 18px;
+    line-height: 1.25;
+    overflow-wrap: break-word;
+  }
+}
+
+
+/* MOBILE LANDSCAPE */
+@media (orientation: landscape) and (max-height: 500px) and (min-width: 481px) {
+
+  /* NAVBAR */
+  .navbar {
+    min-height: 65px;
+    padding: 8px 20px;
+  }
+  .logo-link {
+    width: 48px;
+    height: 48px;
+    min-width: 48px;
+  }
+  .nav-links {
+    margin-left: 25px;
+    gap: 18px;
+  }
+  .nav-links a {
+    font-size: 15px;
+  }
+
+  /* PROJECT TITLE BARS */
+  .barbie-title,
+  .black-heart-title,
+  .lays-title,
+  .dream-title,
+  .koi-title,
+  .mosaic-title {
+    font-size: 30px;
+    margin-bottom: 22px;
+  }
+
+  /* BARBIE - KEEP 2 COLUMNS */
+  .barbie-layout {
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+  }
+  .barbie-right h2 {
+    font-size: 28px;
+  }
+  .barbie-right p {
+    font-size: 18px;
+  }
+
+  /* BLACK HEART - KEEP 3 COLUMNS */
+  .black-heart-layout {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+    width: 90%;
+  }
+  .black-heart-left h2,
+  .black-heart-description h2 {
+    font-size: 24px;
+  }
+  .black-heart-description p {
+    font-size: 16px;
+  }
+
+  /* LAYS - KEEP 2 COLUMNS */
+  .lays-layout {
+    grid-template-columns: 1.2fr 1fr;
+    gap: 14px;
+  }
+  .lays-sketches,
+  .lays-top-images {
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+  }
+  .lays-left h2 {
+    font-size: 28px;
+  }
+  .lays-left p {
+    font-size: 19px;
+  }
+
+  /* HOLOGRAM - KEEP 2 COLUMNS */
+  .dream-layout {
+    grid-template-columns: 0.6fr 1fr;
+    gap: 14px;
+  }
+  .dream-top-images {
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+  }
+  .dream-left h2 {
+    font-size: 25px;
+  }
+  .dream-left p {
+    font-size: 17px;
+  }
+
+  /* KOI - KEEP ORIGINAL ARRANGEMENT */
+  .koi-layout {
+    grid-template-columns: 1.06fr 1.8fr;
+    gap: 14px;
+  }
+  .koi-right {
+    grid-template-columns: 0.75fr 1fr;
+    gap: 10px;
+  }
+  .koi-left h2 {
+    font-size: 24px;
+  }
+  .koi-left p {
+    font-size: 16px;
+  }
+
+  /* MUMBAI MOSAIC - KEEP 2 COLUMNS */
+  .mosaic-layout {
+    grid-template-columns: 0.73fr 1fr;
+    gap: 12px;
+  }
+  .mosaic-top-images {
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+  }
+  .mosaic-description h2 {
+    font-size: 23px;
+  }
+  .mosaic-description p {
+    font-size: 18px;
+  }
+
+  /* KEEP IMAGES INSIDE THEIR COLUMNS */
+  .barbie-layout > *,
+  .black-heart-layout > *,
+  .lays-layout > *,
+  .dream-layout > *,
+  .koi-layout > *,
+  .mosaic-layout > * {
+    min-width: 0;
+  }
+  .barbie-layout img,
+  .black-heart-layout img,
+  .lays-layout img,
+  .dream-layout img,
+  .koi-layout img,
+  .mosaic-layout img {
+    max-width: 100%;
+  }
+}
+
+/* MOBILE PORTRAIT */
+@media (max-width: 480px) and (orientation: portrait) {
+    .navbar {
+        width: 94%;
+        min-height: 70px;
+        padding: 8px 12px;
+        justify-content: center;
+    }
+    .logo-link {
+        width: 45px;
+        height: 45px;
+        min-width: 45px;
+    }
+    .nav-links {
+        margin-left: 10px;
+        gap: 12px;
+        justify-content: center;
+    }
+    .nav-links a {
+        font-size: 12px;
+    }
+    .hero {
+        min-height: 400px;
+        padding: 70px 5% 30px;
+    }
+    .portfolio-title {
+        font-size: 75px;
+    }
+    .portfolio-title h1:first-child {
+        margin-left: 15%;
+    }
+    .portfolio-title h1:last-child {
+        margin-left: 30%;
+    }
+    .hero h2 {
+        font-size: 22px;
+        margin-top: 45px;
+    }
+    .section-heading,
+    .projects > h1 {
+        font-size: 28px;
+        padding: 15px;
+    }
+    .about {
+        flex-direction: column;
+        gap: 25px;
+        padding: 15px;
+    }
+    .about-text,
+    .about-image {
+        width: 100%;
+    }
+    .about-text {
+        padding: 20px;
+    }
+    .about-text p {
+        font-size: 16px;
+    }
+    .project-grid {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+    .project-card {
+        padding: 10px;
+    }
+    .project-card img {
+        width: 100%;
+        aspect-ratio: 1 / 1;
+        object-fit: cover;
+    }
+    .project-card h2 {
+        font-size: 19px;
+    }
+    .barbie-layout,
+    .lays-layout,
+    .dream-layout,
+    .koi-layout,
+    .mosaic-layout {
+        grid-template-columns: 1fr;
+        width: 92%;
+    }
+    .black-heart-layout {
+        grid-template-columns: 1fr;
+        width: 92%;
+    }
+    .detail-content {
+        flex-direction: column;
+        padding: 15px;
+    }
+    .detail-content img,
+    .detail-content > div {
+        width: 100%;
+    }
+    .lays-sketches,
+    .lays-top-images,
+    .dream-top-images,
+    .mosaic-top-images {
+        grid-template-columns: 1fr 1fr;
+    }
+    .koi-right {
+        grid-template-columns: 1fr 1fr;
+    }
+    .project-gallery {
+        grid-template-columns: 1fr;
+    }
+    .project-gallery .wide-image {
+        grid-column: span 1;
+    }
+    .contact {
+        padding: 25px;
+    }
+    .contact h1 {
+        font-size: 30px;
+    }
+}
+    .mosaic-back {
+        display: block !important;
+        width: 100% !important;
+        max-width: 100% !important;
+        margin: 20px auto !important;
+        text-align: center !important;
+        box-sizing: border-box;
+}
+
